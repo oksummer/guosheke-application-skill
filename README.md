@@ -65,6 +65,12 @@ guosheke-application/
 
 ## 安装方法（通用）
 
+**最快方式**：复制下面这句话，直接发给你的 AI 助手（Hermes / Claude Code / Codex / ChatGPT 等），它会自动完成克隆与安装：
+
+```text
+帮我安装一个 Skill：git clone --depth 1 https://github.com/oksummer/guosheke-application-skill.git，然后把其中的 guosheke-application 目录复制到你的 skills 目录（Claude Code 用 ~/.claude/skills/，Codex 用 ~/.codex/skills/，Hermes 用 ~/.hermes/skills/）；若你不支持 Skill 目录，就把 SKILL.md 及 references 作为知识库加载。装完告诉我 skill 名称和触发方式。
+```
+
 本 Skill 采用最常见的 Skill 目录结构（一个目录 + `SKILL.md` + 可选 `references/`、`assets/`），与主流 AI 智能体兼容。把 `guosheke-application/` 目录放进你的智能体的 skills 目录即可：
 
 | 智能体 | 安装位置 |
